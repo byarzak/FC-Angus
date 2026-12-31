@@ -5,8 +5,8 @@ import { family } from '../data'
 const values = [
   {
     icon: Heart,
-    title: 'Family first',
-    detail: 'Every decision starts with the people and the land behind the herd.',
+    title: 'Buyer relationships',
+    detail: 'Clear communication helps cattle buyers make informed decisions.',
   },
   {
     icon: Leaf,
@@ -26,9 +26,9 @@ export default function About() {
       <section className="bg-ink text-cream">
         <div className="mx-auto max-w-[1440px] px-5 py-24 sm:px-8 lg:px-12">
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-rust">About us</p>
-          <h1 className="mt-4 max-w-4xl font-display text-5xl leading-[1.02] tracking-[-0.02em] sm:text-6xl">A family farm with a bold future</h1>
+          <h1 className="mt-4 max-w-4xl font-display text-5xl leading-[1.02] tracking-[-0.02em] sm:text-6xl">Angus cattle with purpose</h1>
           <p className="mt-8 max-w-3xl text-base leading-8 text-cream/80">
-            FC Agnes is a family-owned cattle farm in Stockton, Illinois. For over three decades we have raised, bred and sold quality cattle, guided by the same values that started it: care for the land, the herd and the people.
+            FC Angus, LLC is an active Angus cattle operation based in Freeport, Illinois. The operation is associated with cattle consignments and sales, with a focus on quality breeding and practical herd management.
           </p>
         </div>
       </section>
@@ -38,10 +38,10 @@ export default function About() {
         <div className="mt-10 grid gap-8 md:grid-cols-2">
           <div>
             <p className="text-sm leading-8 text-ink/70">
-              Harold and Margaret Agnes started FC Agnes in 1988 with a small herd and a big belief: good cattle, honest work and a farm that lasts. Over the years the family grew to four generations, and the herd now includes more than a hundred head across several breeds.
+              Kevin Krahmer is identified as a manager and cattle consignor associated with FC Angus, LLC. The operation participates in the regional Angus cattle market and supports buyers seeking cattle from Freeport, Illinois.
             </p>
             <p className="mt-5 text-sm leading-8 text-ink/70">
-              Today the farm runs a focused breeding program, direct cattle sales and guided farm tours. We are proud to be part of the Stockton community and to raise cattle that buyers trust.
+              Our website presents the operation's core areas: cattle sales, breeding, consignments and inquiry-based farm visits.
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2">
@@ -63,8 +63,8 @@ export default function About() {
 
       <section className="bg-cream">
         <div className="mx-auto max-w-[1440px] px-5 py-24 sm:px-8 lg:px-12">
-          <h2 className="max-w-3xl font-display text-4xl leading-[1.05] tracking-[-0.02em] sm:text-5xl">Meet the family</h2>
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <h2 className="max-w-3xl font-display text-4xl leading-[1.05] tracking-[-0.02em] sm:text-5xl">Meet the team</h2>
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {family.map((member) => (
               <div key={member.name} className="border border-black/10 bg-paper p-7 transition duration-300 hover:-translate-y-1 hover:border-rust">
                 <div className="flex h-14 w-14 items-center justify-center bg-ink font-display text-2xl text-cream">

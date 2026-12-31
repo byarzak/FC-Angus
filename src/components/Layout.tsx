@@ -21,9 +21,9 @@ export function Layout() {
     <div className="min-h-screen bg-[#211d19] text-[#f6f1e7]">
       <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#211d19]/95 backdrop-blur-md">
         <div className="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
-          <Link to="/" className="flex items-baseline gap-3" aria-label="FC Agnes home">
-            <span className="font-display text-[29px] tracking-[0.08em]">FC AGNES</span>
-            <span className="hidden text-[9px] font-semibold uppercase tracking-[0.22em] text-[#c2410c] sm:inline">Cattle Co.</span>
+          <Link to="/" className="flex items-baseline gap-3" aria-label="FC Angus home">
+            <span className="font-display text-[29px] tracking-[0.08em]">FC ANGUS</span>
+            <span className="hidden text-[9px] font-semibold uppercase tracking-[0.22em] text-[#c2410c] sm:inline">Angus, LLC</span>
           </Link>
           <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary navigation">
             {links.map(([to, label]) => (
@@ -75,9 +75,9 @@ export function Layout() {
       <footer className="border-t border-white/10 bg-[#16130f]">
         <div className="mx-auto grid max-w-[1440px] gap-10 px-5 py-14 sm:px-8 md:grid-cols-2 lg:grid-cols-4 lg:px-12 lg:py-20">
           <div>
-            <p className="font-display text-3xl tracking-[0.08em]">FC AGNES</p>
-            <p className="mt-1 text-[9px] font-semibold uppercase tracking-[0.24em] text-[#c2410c]">Cattle Co.</p>
-            <p className="mt-5 max-w-xs text-sm leading-7 text-[#d8d2c6]">Family-owned cattle, bold futures. Raising, breeding and selling quality cattle in Stockton, Illinois.</p>
+            <p className="font-display text-3xl tracking-[0.08em]">FC ANGUS</p>
+            <p className="mt-1 text-[9px] font-semibold uppercase tracking-[0.24em] text-[#c2410c]">Angus, LLC</p>
+            <p className="mt-5 max-w-xs text-sm leading-7 text-[#d8d2c6]">Angus cattle, proven purpose. Sales, breeding and consignments based in Freeport, Illinois.</p>
           </div>
           <div>
             <p className="mb-5 text-xs font-semibold uppercase tracking-[0.18em] text-[#c2410c]">Visit</p>
@@ -89,13 +89,13 @@ export function Layout() {
           </div>
           <div>
             <p className="mb-5 text-xs font-semibold uppercase tracking-[0.18em] text-[#c2410c]">Hours</p>
-            {farm.hours.slice(1).map(([day, time]) => (
+            {farm.hours.map(([day, time]) => (
               <p key={day} className="flex justify-between text-sm leading-7"><span>{day}</span><span>{time}</span></p>
             ))}
           </div>
         </div>
         <div className="mx-auto flex max-w-[1440px] items-center justify-between border-t border-white/10 px-5 py-6 text-xs text-[#bdbbb2] sm:px-8 lg:px-12">
-          <p>© 2026 FC Agnes Cattle Co.</p>
+          <p>© 2026 FC Angus, LLC</p>
           <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram" className="text-sm font-semibold uppercase tracking-[0.12em] hover:text-white">Instagram</a>
         </div>
       </footer>

@@ -1,18 +1,13 @@
 export const farm = {
-  name: 'FC Agnes',
-  tagline: 'Family cattle, bold futures',
-  location: 'Stockton, Illinois',
-  phone: '(555) 555-0199',
-  email: 'hello@fcagnes.example',
-  address: '1234 Harvest Road, Stockton, IL 61277',
+  name: 'FC Angus',
+  tagline: 'Angus cattle. Proven purpose.',
+  location: 'Freeport, Illinois',
+  phone: 'Available upon inquiry',
+  email: 'Use the inquiry form',
+  address: 'Freeport, Illinois',
   hours: [
-    ['Monday', '8:00 AM – 5:00 PM'],
-    ['Tuesday', '8:00 AM – 5:00 PM'],
-    ['Wednesday', '8:00 AM – 5:00 PM'],
-    ['Thursday', '8:00 AM – 5:00 PM'],
-    ['Friday', '8:00 AM – 5:00 PM'],
-    ['Saturday', '9:00 AM – 1:00 PM'],
-    ['Sunday', 'Closed'],
+    ['Visits', 'By appointment'],
+    ['Sales', 'By inquiry'],
   ] as [string, string][],
 }
 
@@ -51,10 +46,10 @@ export const services: Service[] = [
 ]
 
 export const stats = [
-  { value: '38', label: 'Years on the land' },
-  { value: '120+', label: 'Cattle in the herd' },
-  { value: '14', label: 'Breed lines' },
-  { value: '4', label: 'Generations strong' },
+  { value: 'Angus', label: 'Breed focus' },
+  { value: 'Illinois', label: 'Midwest roots' },
+  { value: 'Sales', label: 'Cattle consignments' },
+  { value: 'Breeding', label: 'Purposeful genetics' },
 ]
 
 export const herd = [
@@ -82,23 +77,8 @@ export const herd = [
 
 export const family = [
   {
-    name: 'Harold Agnes',
-    role: 'Founder',
-    detail: 'Started the herd in 1988 with a small herd and a big belief.',
-  },
-  {
-    name: 'Margaret Agnes',
-    role: 'Co-founder',
-    detail: 'Built the farm into a family operation with care for land and livestock.',
-  },
-  {
-    name: 'Tom Agnes',
-    role: 'Herd manager',
-    detail: 'Leads daily care, breeding decisions and pasture management.',
-  },
-  {
-    name: 'Sarah Agnes',
-    role: 'Sales & events',
-    detail: 'Connects the farm with buyers, tours and the community.',
+    name: 'Kevin Krahmer',
+    role: 'Manager & cattle consignor',
+    detail: 'Associated with FC Angus, LLC and its active Angus cattle operation in Freeport, Illinois.',
   },
 ]

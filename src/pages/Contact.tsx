@@ -50,7 +50,7 @@ export default function Contact() {
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-rust">Contact &amp; booking</p>
           <h1 className="mt-4 max-w-4xl font-display text-5xl leading-[1.02] tracking-[-0.02em] sm:text-6xl">Get in touch</h1>
           <p className="mt-8 max-w-3xl text-base leading-8 text-cream/80">
-            Questions about the herd, tours or sales? Reach out — the family usually replies within a day.
+            Questions about cattle sales, breeding or consignments? Use the inquiry form below.
           </p>
         </div>
       </section>
@@ -84,11 +84,9 @@ export default function Contact() {
               <div>
                 <h3 className="font-display text-xl">Hours</h3>
                 <p className="mt-2 text-sm leading-7 text-ink/70">
-                  Mon–Fri 8 AM – 5 PM
+                  Visits by appointment
                   <br />
-                  Sat 9 AM – 1 PM
-                  <br />
-                  Sun closed
+                  Sales and consignments by inquiry
                 </p>
               </div>
             </div>
@@ -102,7 +100,7 @@ export default function Contact() {
                 <CircleCheck size={26} className="shrink-0 text-rust" />
                 <div>
                   <h3 className="font-display text-2xl">Thank you, {values.name.trim().split(' ')[0]}.</h3>
-                  <p className="mt-2 text-sm leading-7 text-ink/70">Your message has been noted. The family will get back to you soon.</p>
+                  <p className="mt-2 text-sm leading-7 text-ink/70">Your message has been noted for this website demonstration.</p>
                 </div>
               </div>
             ) : (

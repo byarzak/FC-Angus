@@ -27,14 +27,14 @@ export default function Home() {
         <div className="pointer-events-none absolute -top-40 -right-40 h-96 w-96 rounded-full bg-rust/20 blur-3xl" />
         <div className="mx-auto grid max-w-[1440px] items-center gap-12 px-5 py-24 sm:px-8 lg:grid-cols-2 lg:px-12 lg:py-32">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-rust">Family-owned cattle farm · Stockton, Illinois</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-rust">Angus cattle operation · Freeport, Illinois</p>
             <h1 className="mt-6 font-display text-5xl leading-[0.95] tracking-[-0.03em] sm:text-6xl lg:text-7xl">
               Family cattle.
               <br />
               <span className="text-rust">Bold futures.</span>
             </h1>
             <p className="mt-8 max-w-xl text-base leading-8 text-cream/80">
-              FC Agnes is a family-run cattle farm raising, breeding and selling quality cattle. Four generations strong, we care for the land and the herd every day.
+              FC Angus, LLC is an active Angus cattle operation providing cattle sales, breeding and consignments in the Freeport, Illinois area.
             </p>
             <div className="mt-10 flex flex-wrap items-center gap-4">
               <Link
@@ -79,7 +79,7 @@ export default function Home() {
       <section className="mx-auto max-w-[1440px] px-5 py-24 sm:px-8 lg:px-12">
         <p className="text-xs font-semibold uppercase tracking-[0.24em] text-rust">What we do</p>
         <h2 className="mt-4 max-w-3xl font-display text-4xl leading-[1.05] tracking-[-0.02em] sm:text-5xl">Services &amp; offerings</h2>
-        <p className="mt-5 max-w-2xl text-base leading-8 text-ink/70">From breeding to sales, everything we do is family-run and built around the herd.</p>
+        <p className="mt-5 max-w-2xl text-base leading-8 text-ink/70">From breeding to sales, the operation is focused on sound cattle and informed buyer relationships.</p>
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {services.map((service) => {
             const Icon = serviceIcons[service.icon] ?? Beef
@@ -123,13 +123,13 @@ export default function Home() {
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-rust">Plan a visit</p>
             <h2 className="mt-4 max-w-xl font-display text-4xl leading-[1.05] tracking-[-0.02em] sm:text-5xl">Come see the herd in person</h2>
-            <p className="mt-4 max-w-xl text-base leading-8 text-ink/70">Tours, school visits and group outings — schedule a visit with the family.</p>
+            <p className="mt-4 max-w-xl text-base leading-8 text-ink/70">Schedule a cattle visit or ask for information about available consignments and breeding opportunities.</p>
           </div>
           <div className="flex flex-col gap-3 text-sm">
             <span className="flex items-center gap-3"><MapPin size={18} className="text-rust" /> {farm.address}</span>
             <span className="flex items-center gap-3"><Phone size={18} className="text-rust" /> {farm.phone}</span>
             <span className="flex items-center gap-3"><Mail size={18} className="text-rust" /> {farm.email}</span>
-            <span className="flex items-center gap-3"><Clock size={18} className="text-rust" /> Mon–Fri 8 AM – 5 PM</span>
+            <span className="flex items-center gap-3"><Clock size={18} className="text-rust" /> Visits by appointment</span>
           </div>
         </div>
       </section>
