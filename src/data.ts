@@ -4,7 +4,7 @@ export const farm = {
   location: 'Freeport, Illinois',
   phone: 'Available upon inquiry',
   email: 'Use the inquiry form',
-  address: 'Freeport, Illinois',
+  address: 'Stockton, Illinois',
   hours: [
     ['Visits', 'By appointment'],
     ['Sales', 'By inquiry'],
